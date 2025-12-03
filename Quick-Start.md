@@ -13,6 +13,7 @@ epitech_color = ANSI.Color.epitech_fg() + ANSI.Color.rgb_bg(0, 0, 0)
 
 message = epitech_color + Text.Text("Hello").bold()
 System.Console.print(message)
+```
 
 ## Display an Animation
 
