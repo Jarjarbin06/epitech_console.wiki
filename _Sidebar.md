@@ -2,34 +2,34 @@
 
 - [Home](Home)
 
-## 📘 Getting Started
+## Getting Started
 - [Introduction](Introduction)
 - [Installation](Installation)
 - [Quick Start](Quick-Start)
 
-## 🎨 Core Components
+## Core Components
 - [Text](Text)
 - [ANSI](ANSI)
 - [Animation](Animation)
 - [System](System)
 - [Error](Error)
 
-## ⚙ Configuration
+## Configuration
 - [Config File](Config)
 - ⚠️ [PATH Variable](PATH)
 - ⚠️ [Environment Behavior](Environment)
 
-## 🔧 Advanced
+## Advanced
 - ⚠️ [API Reference](API-Reference)
 - ⚠️ [Internal Architecture](Architecture)
 - ⚠️ [Extending the Library](Extending)
 - ⚠️ [Release Notes](Release-Notes)
 
-## 📦 Packaging & Deployment
+## Packaging & Deployment
 - ⚠️ [Releases](Releases)
 - ⚠️ [PyPI Publishing](PyPI)
 
-## ❓ Help
+## Help
 - ⚠️ [FAQ](FAQ)
 - ⚠️ [Troubleshooting](Troubleshooting)
 - [Submit an Issue](https://github.com/Jarjarbin06/epitech_console/issues)
