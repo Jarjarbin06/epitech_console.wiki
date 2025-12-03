@@ -21,7 +21,7 @@ GitHub (Development Version)
 ```bash
 git clone https://github.com/Jarjarbin06/epitech_console.git
 cd epitech_console
-./install-package
+./script/install-package
 ```
 
 ## Update
@@ -33,7 +33,7 @@ pip install --upgrade epitech_console
 GitHub:
 ```bash
 git pull
-./install-package
+./script/install-package
 ```
 
 ## Uninstall
@@ -44,5 +44,5 @@ pip uninstall epitech_console
 
 GitHub:
 ```bash
-./uninstall-package
+./script/uninstall-package
 ```
