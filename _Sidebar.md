@@ -19,30 +19,15 @@
 - [PATH Variable](PATH)
 - [Environment Behavior](Environment)
 
-## 🖥 Console Usage
-- [Console.print](Console-print)
-- [Console.size](Console-size)
-- [Console.clear](Console-clear)
-- [Console.input](Console-input)
-
-## 🧩 Animations
-- [BasePack](BasePack)
-- [Custom Styles](Custom-Styles)
-- [Creating Animations](Create-Animation)
-
-## 🌈 Styling
-- [Colors](Colors)
-- [Cursor](Cursor)
-- [Formatting](Formatting)
-
 ## 📦 Packaging & Deployment
 - [Releases](Releases)
 - [PyPI Publishing](PyPI)
 
 ## 🔧 Advanced
+- [API Reference](API-Reference)
 - [Internal Architecture](Architecture)
 - [Extending the Library](Extending)
-- [Performance Notes](Performance)
+- [Release Notes](Release-Notes)
 
 ## ❓ Help
 - [FAQ](FAQ)
