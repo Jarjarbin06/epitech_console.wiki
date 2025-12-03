@@ -7,12 +7,10 @@ Add colors, animations, progress bars, and more to your command-line application
 
 ## Quick Links
 
-- [Installation](Installation)  
-- [Usage](Usage)  
-- [API Reference](API-Reference)  
-- [Configuration](Configuration)  
-- [Release Notes](Release-Note)  
-- [Footer](Footer)
+- [Installation](Installation)
+- [Configuration](Config)
+- [API Reference](API-Reference)
+- [Release Notes](Release-Note)
 
 ---
 
