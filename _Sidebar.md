@@ -19,15 +19,15 @@
 - [PATH Variable](PATH)
 - [Environment Behavior](Environment)
 
-## 📦 Packaging & Deployment
-- [Releases](Releases)
-- [PyPI Publishing](PyPI)
-
 ## 🔧 Advanced
 - [API Reference](API-Reference)
 - [Internal Architecture](Architecture)
 - [Extending the Library](Extending)
 - [Release Notes](Release-Notes)
+
+## 📦 Packaging & Deployment
+- [Releases](Releases)
+- [PyPI Publishing](PyPI)
 
 ## ❓ Help
 - [FAQ](FAQ)
