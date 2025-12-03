@@ -10,7 +10,7 @@
 - [ANSI](ANSI)
 - [Animation](Animation)
 - [System](System)
-- [Error Handling](Error)
+- [Error](Error)
 
 ## ⚙ Configuration
 - [Config File](Config)
