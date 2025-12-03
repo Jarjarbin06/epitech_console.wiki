@@ -26,3 +26,28 @@ for _ in range(5):
     System.Console.print(anim.render(delete=True), sleep=0.5)
     anim.update()
 ```
+
+## Create a Custom Animation
+
+```python
+from epitech_console import Animation, System
+
+anim = Animation.Animation(["Frame 1", "Frame 2", "Frame 3"])
+
+for _ in range(5):
+    System.Console.print(anim.render(delete=True), sleep=0.5)
+    anim.update()
+```
+
+## Use a Progress Bar
+```python
+from epitech_console.Animation import ProgressBar, Spinner
+from epitech_console import System
+
+spinner = Spinner.stick()
+bar = ProgressBar(length=20, percent_style="mix", spinner=spinner)
+
+for i in range(101):
+    bar.update(i, update_spinner=(i % 5 == 0))
+    System.Console.print(bar.render(delete=True), sleep=0.05)
+```
