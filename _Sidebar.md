@@ -1,5 +1,7 @@
 # Epitech Console
 
+- [Home](Home)
+
 ## 📘 Getting Started
 - [Introduction](Introduction)
 - [Installation](Installation)
