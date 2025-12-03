@@ -19,7 +19,7 @@ pip install epitech_console
 
 GitHub (Development Version)
 ```bash
-git clone git@github.com:Jarjarbin06/epitech_console.git
+git clone https://github.com/Jarjarbin06/epitech_console.git
 cd epitech_console
 ./install-package
 ```
