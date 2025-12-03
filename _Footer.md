@@ -1,5 +1,3 @@
----
-
 <div align="center">
 
 ### 🧰 **epitech_console**  
