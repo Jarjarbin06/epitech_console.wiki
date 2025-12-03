@@ -51,3 +51,29 @@ for i in range(101):
     bar.update(i, update_spinner=(i % 5 == 0))
     System.Console.print(bar.render(delete=True), sleep=0.05)
 ```
+
+## Measure Time with StopWatch
+```python
+from epitech_console import System
+
+sw = System.StopWatch(start=True)
+System.Time.sleep(2)
+sw.stop()
+System.Console.print(f"Elapsed time: {sw.elapsed()}")
+```
+
+## Create or Load a Config File
+```python
+from epitech_console.System import Config
+
+path = "."
+
+if not Config.exist(path):
+    Config.create(
+        path,
+        {
+            "GENERALE": {"theme": "dark", "language": "en"},
+            "USER": {"username": "guest", "email": "email@example.com"}
+        }
+    )
+```
