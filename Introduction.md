@@ -1,6 +1,7 @@
 # Epitech Console
 
-![Epitech Logo](https://www.epitech.eu/wp-content/uploads/Epitech-Accueil.png)
+<img src="https://github.com/Jarjarbin06/epitech_console/blob/main/src/epitech_logo.png?raw=true" alt="Epitech logo" width="50%">
+<img src="https://github.com/Jarjarbin06/epitech_console/blob/main/src/epitech_console_logo.png?raw=true" alt="Epitech Console logo" width="50%">
 
 ## Overview
 
