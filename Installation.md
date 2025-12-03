@@ -1,6 +1,6 @@
 # Installation
 
-This page explains how to install **epitech_console** on your system.
+This page explains how to install, update and uninstall **epitech_console** on your system.
 
 > **Requirement:**  
 > Python **3.8 or newer** must be installed.
@@ -11,14 +11,38 @@ To check your Python version:
 python --version
 ```
 
-Install from PyPI (Release Version)(Recommended)
+## Install
+PyPI (Release Version)(Recommended)
 ```bash
 pip install epitech_console
 ```
 
-Install from GitHub (Development Version)
+GitHub (Development Version)
 ```bash
 git clone git@github.com:Jarjarbin06/epitech_console.git
 cd epitech_console
 ./install-package
+```
+
+## Update
+PyPI:
+```bash
+pip install --upgrade epitech_console
+```
+
+GitHub:
+```bash
+git pull
+./install-package
+```
+
+## Uninstall
+PyPI:
+```bash
+pip uninstall epitech_console
+```
+
+GitHub:
+```bash
+./uninstall-package
 ```
