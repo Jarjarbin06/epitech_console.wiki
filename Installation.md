@@ -9,3 +9,16 @@ To check your Python version:
 
 ```bash
 python --version
+```
+
+Install from PyPI (Release Version)(Recommended)
+```bash
+pip install epitech_console
+```
+
+Install from GitHub (Development Version)
+```bash
+git clone git@github.com:Jarjarbin06/epitech_console.git
+cd epitech_console
+./install-package
+```
