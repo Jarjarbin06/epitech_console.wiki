@@ -1,1 +1,55 @@
-Welcome to the epitech_console wiki!
+# Epitech Console
+
+![Epitech Logo](https://www.epitech.eu/wp-content/uploads/Epitech-Accueil.png)
+
+## Overview
+
+**epitech_console** is a Python library designed to enhance terminal applications with clear formatting, color handling, animations, progress bars, configuration helpers, robust error utilities, and cursor/screen control tools.
+
+It provides a structured and ergonomic way to build high-quality console interfaces while remaining lightweight and easy to use.
+
+Current version: **v0.1.6**
+
+---
+
+## Key Features
+
+### 🖍 Text & Formatting
+- Rich formatting (bold, italic, underline, strikethrough)
+- Predefined semantic styles (error, warning, ok, info)
+- ANSI color helpers (RGB, theme colors, background, foreground)
+- URL and file path clickable links (if supported by the terminal)
+
+### 🎞 Animations
+- Ready-to-use animation packs (BasePack)
+- Custom frame-based animations
+- Progress bars with customizable styles
+- Spinners (stick, cross, plus)
+
+### ⚙ System Utilities
+- Stopwatch for precise timing
+- Config manager (INI format)
+- Console control (colored printing, line deletion, clearing, sleeping)
+- Cursor movement (up, down, left, right, absolute positioning)
+
+### 🛠 Error Handling
+- Styled error messages with optional file & line linking
+
+---
+
+## Tech Stack
+- **Language:** Python ≥ 3.8
+- **Dependencies:** None (fully standalone)
+
+---
+
+## Useful Links
+- **Repository:** https://github.com/Jarjarbin06/epitech_console  
+- **Issues:** https://github.com/Jarjarbin06/epitech_console/issues  
+- **PyPI:** https://pypi.org/project/epitech_console/  
+
+---
+
+## About
+- **Author:** Nathan Jarjarbin  
+- **License:** GPL-3.0  
