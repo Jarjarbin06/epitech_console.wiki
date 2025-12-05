@@ -8,7 +8,7 @@ Maintained by **Jarjarbin’s Studio**
 
 ---
 
-📦 Latest Release: **0.1.7** 
+📦 Latest Release: **0.1.7.2** 
 
 📝 Documentation available in the sidebar  
 💬 Issues & suggestions:  
