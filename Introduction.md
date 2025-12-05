@@ -9,7 +9,7 @@
 
 It provides a structured and ergonomic way to build high-quality console interfaces while remaining lightweight and easy to use.
 
-Current version: **v0.1.6**
+Current version: **v0.1.7**
 
 ---
 
@@ -39,7 +39,7 @@ Current version: **v0.1.6**
 ---
 
 ## Tech Stack
-- **Language:** Python ≥ 3.8
+- **Language:** Python ≥ 3.11
 - **Dependencies:** None (fully standalone)
 
 ---

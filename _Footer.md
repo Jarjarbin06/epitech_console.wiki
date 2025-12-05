@@ -10,7 +10,7 @@ Maintained by **Jarjarbin’s Studio**
 
 ---
 
-📦 Latest Release: **0.1.5**  
+📦 Latest Release: **0.1.7** 
 📝 Documentation available in the sidebar  
 💬 Issues & suggestions:  
 [Open an Issue](https://github.com/Jarjarbin06/epitech_console/issues)
