@@ -26,7 +26,7 @@ cd epitech_console
 
 GitHub (Development Version)
 ```bash
-git clone -b latest https://github.com/Jarjarbin06/epitech_console.git
+git clone https://github.com/Jarjarbin06/epitech_console.git
 cd epitech_console
 ./script/install-package
 ```
