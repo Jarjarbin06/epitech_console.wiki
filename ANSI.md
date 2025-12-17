@@ -10,12 +10,12 @@ Base class for constructing ANSI escape sequences.
 
 **Key attributes:**
 - `ESC` — Base escape character.
-- `len(ANSI(...))` returns the number of visible characters (usually 0).
+- `len(ANSI(...))` returns the number of characters.
 
 ---
 
 ### **BasePack**
-Pre-built coloring ANSI sequences (error, warning, ok, info).
+Pre-built coloring ANSI sequences (error, warning, valid, info).
 
 **Key function:**
 - `update()` — Rebuild all colors. (no real use yet except when initializing)
@@ -26,10 +26,12 @@ Pre-built coloring ANSI sequences (error, warning, ok, info).
 Provides all color-related ANSI sequences.
 
 **Capabilities:**
+- Pre-built colors:  
+  `color(color: Any | str | int)
 - Standard colors:  
-  `color_fg(code)`, `color_bg(code)`
+  `color_fg(code: int)`, `color_bg(code: int)`
 - True RGB support:  
-  `rgb_fg(r,g,b)`, `rgb_bg(r,g,b)`
+  `rgb_fg(r: int, g: int, b: int)`, `rgb_bg(r: int, g: int, b: int)`
 - Epitech-themed palettes:  
   `epitech_fg()`, `epitech_bg()`  
   `epitech_dark_fg()`, `epitech_dark_bg()`
@@ -40,8 +42,8 @@ Provides all color-related ANSI sequences.
 Controls terminal cursor movement and visibility.
 
 **Main methods:**
-- Movement: `up()`, `down()`, `left()`, `right()`, `move(x,y)`
-- Positioning: `set()`, `reset()`, `move_column()`
+- Movement: `up(n: int = 1)`, `down(n: int = 1)`, `left(n: int = 1)`, `right(n: int = 1)`, `move(x: int = 0, y: int = 0)`, `move_column(x: int = 0)`
+- Positioning: `set()`, `reset()`
 - Line navigation: `previous()`, `next()`, `top()`
 - Visibility: `hide()`, `show()`
 
