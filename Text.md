@@ -10,12 +10,14 @@ It supports chaining, ANSI formatting, and embedded links.
 - Supports link generation for terminals/editors that recognize them.
 
 **Key methods:**
-- `Text(text: object | str = "")` — Create a text object.
+- `Text(text: list[Any | str] | Any | str = "")` — Create a text object.
 - `url_link(url: str, text: str | None = None)` — Create a clickable URL.
 - `file_link(path: str, line: int | None = None)` — Create a file reference link.
 
-**Length support:**  
-`len(Text(...))` returns the visible character count.
+**support:**  
+`len(Text(...))` returns the character count.
+`str(Text(...))` returns string of the object.
+`repr(Text(...))` returns the representation of the object.
 
 ---
 
@@ -23,11 +25,10 @@ It supports chaining, ANSI formatting, and embedded links.
 Tools to apply visual styles to `Text`, ANSI blocks, animations, and strings.
 
 **Available styling methods:**
-- `bold()`, `italic()`, `underline()`, `strikthrough()`, `hide()`
-- Semantic styles: `error()`, `warning()`, `ok()`, `info()`
-- `reset()` — Clear formatting.
-- `apply(obj, sequence)` — Apply any ANSI sequence to any supported object.
+- `reset`, `bold()`, `italic()`, `underline()`, `hide()`, `strikthrough()`
+- Semantic styles: `error()`, `warning()`, `valid()`, `info()`
+- `apply(obj: Any, sequence: Any | None = None)` — Apply any ANSI sequence to any supported object.
 
 **Utilities:**
-- `tree(d, title=None, indent=0)` — Generate a tree-like structure (similar to `bash tree`).
+- `tree(d: dict | str | list, title: str | None = None, indent: int= 0)` — Generate a tree-like structure (similar to `bash tree`).
 - `module_tree()` — Display the internal module structure.
