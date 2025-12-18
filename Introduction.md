@@ -47,9 +47,9 @@ Current version: **v0.1.8**
 ---
 
 ## Useful Links
-- **Repository:** https://github.com/Jarjarbin06/epitech_console  
-- **Issues:** https://github.com/Jarjarbin06/epitech_console/issues  
-- **PyPI:** https://pypi.org/project/epitech_console/  
+- **Repository:** [https://github.com/Jarjarbin06/epitech_console](https://github.com/Jarjarbin06/epitech_console)
+- **Issues:** [https://github.com/Jarjarbin06/epitech_console/issues](https://github.com/Jarjarbin06/epitech_console/issues)
+- **PyPI:** [https://pypi.org/project/epitech_console/](https://pypi.org/project/epitech_console/)
 
 ---
 
