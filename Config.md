@@ -57,10 +57,7 @@ Or update it programmatically:
 from epitech_console.System import Config
 
 config = Config.read(".")
-config.set("SETTING", "show-banner", "False")
-
-with open("./config.ini", "w") as f:
-    config.write(f)
+config.set("SETTING", "show-banner", False)
 ```
 
 ## Location of the Config File
