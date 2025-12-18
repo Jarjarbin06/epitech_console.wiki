@@ -18,7 +18,9 @@ auto-color = True
 safe-mode = False
 minimal-mode = False
 debug = True
+debug-full = True
 log = True
+opened-log = null
 ```
 
 ## Sections Overview
@@ -39,8 +41,10 @@ Controls the behavior of the console utilities.
 | auto-color | bool | True | Automatically applies colors when using text formatting utilities. |
 | safe-mode | bool | False | Disables animations and advanced features for compatibility with non-ANSI terminals. |
 | minimal-mode | bool | False | Uses a simplified output style (e.g., no heavy formatting). |
-| debug | bool | True | Enables developer-focused debug messages. |
+| debug | bool | True | Enables debug messages. |
+| debug-full | bool | True | Enables full debug messages. |
 | log | bool | True | Enables internal operation logging. |
+| opened-log | str | null | currently opened log file. |
 
 ## Editing the Configuration
 You may edit the configuration manually:
