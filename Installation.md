@@ -21,14 +21,14 @@ GitHub (Release Version)
 ```bash
 git clone -b latest https://github.com/Jarjarbin06/epitech_console.git
 cd epitech_console
-./script/install-package
+make install
 ```
 
 GitHub (Development Version)
 ```bash
 git clone https://github.com/Jarjarbin06/epitech_console.git
 cd epitech_console
-./script/install-package
+make install
 ```
 
 ## Update
@@ -40,7 +40,7 @@ pip install --upgrade epitech_console
 GitHub:
 ```bash
 git pull
-./script/install-package
+make reinstall
 ```
 
 ## Uninstall
@@ -51,5 +51,5 @@ pip uninstall epitech_console
 
 GitHub:
 ```bash
-./script/uninstall-package
+make uninstall
 ```
