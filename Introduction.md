@@ -43,8 +43,7 @@ Current version: **v0.1.8**
 
 ## Tech Stack
 - **Language:** Python ≥ 3.11
-- **Dependencies:** None (fully standalone)
-
+- **Dependencies:** datetime
 ---
 
 ## Useful Links
