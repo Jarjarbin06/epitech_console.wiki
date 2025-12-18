@@ -30,11 +30,14 @@ Current version: **v0.1.8**
 ### ⚙ System Utilities
 - Stopwatch for precise timing
 - Config manager (INI format)
+- Logging system (LOG custom format)
+- Module's settings
 - Console control (colored printing, line deletion, clearing, sleeping)
 - Cursor movement (up, down, left, right, absolute positioning)
 
 ### 🛠 Error Handling
 - Styled error messages with optional file & line linking
+- Custom errors: ErrorLaunch - ErrorImport - ErrorType - ErrorValue
 
 ---
 
