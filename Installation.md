@@ -30,6 +30,7 @@ git clone https://github.com/Jarjarbin06/epitech_console.git
 cd epitech_console
 make install
 ```
+(although you may need to do `./script/install-package` to install for older version)
 
 ## Update
 PyPI:
@@ -42,6 +43,7 @@ GitHub:
 git pull
 make reinstall
 ```
+(although you may need to do `./script/auto-reload` to reinstall for older version)
 
 ## Uninstall
 PyPI:
@@ -53,3 +55,4 @@ GitHub:
 ```bash
 make uninstall
 ```
+(although you may need to do `./script/uninstall-package` to install for older version)
