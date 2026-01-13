@@ -23,3 +23,5 @@ Add colors, animations, progress bars, and more to your command-line application
 
 ⭐️ Star the project on [GitHub](https://github.com/Jarjarbin06/epitech_console)  
 🐛 Report issues in [Issues](https://github.com/Jarjarbin06/epitech_console/issues)
+
+<div style="text-align: center;"><small>This wiki was made with AI</small></div>
