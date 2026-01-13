@@ -1,5 +1,5 @@
-<img src="https://github.com/Jarjarbin06/epitech_console/blob/main/src/epitech_logo.png?raw=true" alt="Epitech logo" width="49%" style="display:inline-block; margin-right:1%;">
-<img src="https://github.com/Jarjarbin06/epitech_console/blob/main/src/epitech_console_logo.png?raw=true" alt="Epitech Console logo" width="49%" style="display:inline-block;">
+<img src="https://github.com/Jarjarbin06/epitech_console/blob/main/source/epitech_logo.png?raw=true" alt="Epitech logo" width="49%" style="display:inline-block; margin-right:1%;">
+<img src="https://github.com/Jarjarbin06/epitech_console/blob/main/source/epitech_console_logo.png?raw=true" alt="Epitech Console logo" width="49%" style="display:inline-block;">
 
 # Epitech Console
 
@@ -9,7 +9,9 @@
 
 It provides a structured and ergonomic way to build high-quality console interfaces while remaining lightweight and easy to use.
 
-Current version: **v0.1.8**
+Wiki version: **v0.1.7**\
+Latest release version: **v0.1.8.3**\
+Development version: **v0.1.9**
 
 ---
 
