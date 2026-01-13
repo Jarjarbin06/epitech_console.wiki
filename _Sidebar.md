@@ -26,7 +26,7 @@
 - ⚠️ [Release Notes](Release-Notes)
 
 ## Packaging & Deployment
-- ⚠[Releases](Release-Note)
+- [Releases](Release-Note)
 - ⚠️ [PyPI Publishing](PyPI)
 
 ## Help
