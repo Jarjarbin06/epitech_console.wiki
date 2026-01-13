@@ -1,4 +1,4 @@
-<div align="center">
+<div style="text-align: center;">
 
 ### 🧰 **epitech_console**  
 Tools • Animations • ANSI Formatting • System Utilities
@@ -8,7 +8,7 @@ Maintained by **Jarjarbin’s Studio**
 
 ---
 
-📦 Latest Release: **0.1.7.2** 
+📦 Latest Release: **0.1.8.3** 
 
 📝 Documentation available in the sidebar  
 💬 Issues & suggestions:  
@@ -17,5 +17,6 @@ Maintained by **Jarjarbin’s Studio**
 ---
 
 Made with ❤️ for developers
+<div style="text-align: center;"><small>This wiki was made with AI</small></div>
 
 </div>
