@@ -17,6 +17,7 @@ Maintained by **Jarjarbin’s Studio**
 ---
 
 Made with ❤️ for developers
+
 <small>This wiki was made with AI</small>
 
 </div>
