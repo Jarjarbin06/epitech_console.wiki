@@ -1,4 +1,4 @@
-<div style="text-align: center;">
+<div align="center">
 
 ### 🧰 **epitech_console**  
 Tools • Animations • ANSI Formatting • System Utilities
